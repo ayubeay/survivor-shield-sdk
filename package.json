@@ -1,0 +1,31 @@
+{
+  "name": "@survivorshield/shield",
+  "version": "1.0.1",
+  "description": "Drop-in SDK for Shield Router Oracle — risk-aware execution control for Solana",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "license": "MIT",
+  "author": "SURVIVOR (@youngs_modulus)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ayubeay/survivor-shield-sdk.git"
+  },
+  "keywords": [
+    "solana",
+    "shield-router",
+    "oracle",
+    "risk",
+    "attestation",
+    "survivor",
+    "defi",
+    "swap-protection"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md"
+  ]
+}
